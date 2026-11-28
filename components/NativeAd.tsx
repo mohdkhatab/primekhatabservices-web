@@ -21,11 +21,20 @@ const AD_HTML = `<!DOCTYPE html>
 <script async data-cfasync="false" src="https://bancadeltempoidea.org/21/709ff487aff9635be12d29d07db1b71f"></script>
 </body></html>`;
 
+/**
+ * ADS SWITCH — disabled on Prime's order (28 Nov 2026): "ads block kar
+ * do, jab main bolunga tab enable kar dena". Flip ADS_ENABLED to true
+ * to bring every ad frame back exactly as it was; all placements in
+ * the grids and detail pages stay wired to this component.
+ */
+const ADS_ENABLED = false;
+
 export default function NativeAd({
   variant = "standalone",
 }: {
   variant?: "grid" | "standalone";
 }) {
+  if (!ADS_ENABLED) return null;
   return (
     <div className={variant === "grid" ? "w-full" : "mx-auto w-full max-w-[580px]"}>
       <div className="flex h-full flex-col rounded-lg border border-slate-300 bg-white px-2 pb-2 pt-1.5">
