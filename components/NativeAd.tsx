@@ -17,17 +17,18 @@ const AD_HTML = `<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>html,body{margin:0;padding:0;overflow:hidden;background:#ffffff}</style>
 </head><body>
-<div id="container-709ff487aff9635be12d29d07db1b71f"></div>
-<script async data-cfasync="false" src="https://bancadeltempoidea.org/21/709ff487aff9635be12d29d07db1b71f"></script>
+<div id="container-2f2b73826b109abd443249dc1414b845"></div>
+<script async data-cfasync="false" src="https://bicea.org/21/2f2b73826b109abd443249dc1414b845"></script>
 </body></html>`;
 
 /**
- * ADS SWITCH — disabled on Prime's order (28 Nov 2026): "ads block kar
- * do, jab main bolunga tab enable kar dena". Flip ADS_ENABLED to true
- * to bring every ad frame back exactly as it was; all placements in
- * the grids and detail pages stay wired to this component.
+ * ADS SWITCH — disabled 28 Nov 2026 on Prime's order, RE-ENABLED
+ * 5 Dec 2026 on Prime's order with the NEW ad code (bicea.org unit
+ * 2f2b7382...). Flip ADS_ENABLED to false to hide every ad frame
+ * again; all placements in the grids and detail pages stay wired
+ * to this component.
  */
-const ADS_ENABLED = false;
+const ADS_ENABLED = true;
 
 export default function NativeAd({
   variant = "standalone",
