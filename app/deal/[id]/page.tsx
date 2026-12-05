@@ -19,6 +19,7 @@ import DealCard from "@/components/DealCard";
 import PosterBanner from "@/components/PosterBanner";
 import FaqAccordion, { type Faq } from "@/components/FaqAccordion";
 import NativeAd from "@/components/NativeAd";
+import VoiceGuide from "@/components/VoiceGuide";
 
 export const revalidate = 60;
 
@@ -320,6 +321,9 @@ export default async function DealPage({ params }: { params: { id: string } }) {
           </div>
         </div>
       </article>
+
+      {/* Voice guide (only on deals that have one) */}
+      <VoiceGuide dealId={deal.id} />
 
       {/* Key Benefits + How to Redeem */}
       <div className="mt-8 grid gap-8 md:grid-cols-2">
