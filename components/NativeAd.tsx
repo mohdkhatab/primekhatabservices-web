@@ -24,11 +24,12 @@ const AD_HTML = `<!DOCTYPE html>
 /**
  * ADS SWITCH — disabled 28 Nov 2026 on Prime's order, RE-ENABLED
  * 5 Dec 2026 on Prime's order with the NEW ad code (bicea.org unit
- * 2f2b7382...). Flip ADS_ENABLED to false to hide every ad frame
- * again; all placements in the grids and detail pages stay wired
- * to this component.
+ * 2f2b7382...), DISABLED AGAIN 13 Dec 2026 on Prime's order
+ * ("ads ko block kar do, abhi ke liye band kar do"). Flip
+ * ADS_ENABLED to true to show ad frames again; all placements in
+ * the grids and detail pages stay wired to this component.
  */
-const ADS_ENABLED = true;
+const ADS_ENABLED = false;
 
 export default function NativeAd({
   variant = "standalone",
